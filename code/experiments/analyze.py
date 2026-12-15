@@ -110,10 +110,11 @@ def rank_table(df: pd.DataFrame, metric: str = "f1", proposed: str = "DECK"):
             run = max(run, min(1.0, (k - i) * pv[c]))
             adj[c] = run
         for c in pv:
+            tie = np.isclose(piv[proposed], piv[c])  # scores equal up to rounding error count as ties alone
             tests[c] = dict(p=pv[c], p_holm=adj[c],
-                            wins=int((piv[proposed] > piv[c]).sum()),
-                            ties=int(np.isclose(piv[proposed], piv[c]).sum()),
-                            losses=int((piv[proposed] < piv[c]).sum()))
+                            wins=int(((piv[proposed] > piv[c]) & ~tie).sum()),
+                            ties=int(tie.sum()),
+                            losses=int(((piv[proposed] < piv[c]) & ~tie).sum()))
     return piv, avg_rank, fr, tests
 
 
