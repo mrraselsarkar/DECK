@@ -1,0 +1,72 @@
+{
+ "ADWIN": {
+  "delta": 0.002
+ },
+ "CTM": {
+  "arl0": 100000.0,
+  "betting": "plugin"
+ },
+ "DDM": {
+  "drift_threshold": 2.5,
+  "warm_start": 100
+ },
+ "DECK": {
+  "arl0": 20000.0,
+  "m0": 240,
+  "n0": 1200
+ },
+ "DriftLens": {
+  "margin": 0.25,
+  "w": 300
+ },
+ "EDDM": {
+  "alpha": 0.98,
+  "beta": 0.95
+ },
+ "FoMED-TKDE": {
+  "alpha": 0.01,
+  "block": null
+ },
+ "HDDM-A": {
+  "drift_confidence": 0.01,
+  "warning_confidence": 0.05
+ },
+ "HDDM-W": {
+  "drift_confidence": 0.001,
+  "lambda_val": 0.01,
+  "warning_confidence": 0.005
+ },
+ "KSWIN": {
+  "alpha": 0.001,
+  "stat_size": 30,
+  "window_size": 100
+ },
+ "NEWMA": {
+  "B": 50,
+  "arl0": 100000.0
+ },
+ "PH": {
+  "delta": 0.005,
+  "threshold": 25.0
+ },
+ "Raw-MMD": {
+  "arl0": 100000.0,
+  "m0": 240,
+  "n0": 1200
+ },
+ "STEPD": {
+  "alpha_drift": 0.01,
+  "window": 50
+ },
+ "Scan-B": {
+  "B0": 100,
+  "arl0": 20000.0,
+  "burnin": 500
+ },
+ "WB-MMD": {
+  "arl0": 100000.0,
+  "l": "auto",
+  "m0": 240,
+  "n0": 1200
+ }
+}

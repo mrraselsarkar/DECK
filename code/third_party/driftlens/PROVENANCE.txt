@@ -1,0 +1,5 @@
+Unmodified copy of driftlens/*.py from the PyPI source distribution driftlens-0.1.4.tar.gz
+(github.com/grecosalvatore/drift-lens, MIT licence, see LICENSE.md).
+Vendored because the PyPI wheel and sdist install an EMPTY package (setup.py uses
+find_packages(where='driftlens'), which finds no package; wheel RECORD lists no .py files).
+Do not edit these files.

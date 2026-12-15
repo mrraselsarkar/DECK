@@ -1,0 +1,1013 @@
+{
+ "subjects": {
+  "S1": {
+   "raw_acc_len": 294784,
+   "label_len": 36848,
+   "mismatch_acc_minus_8x_labels": 0,
+   "n_labels_used": 36848,
+   "retained": 221792,
+   "nan_fraction_before_fill": 0.0,
+   "nan_fraction_per_channel": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "activity_sequence": [
+    [
+     1,
+     22400
+    ],
+    [
+     2,
+     9184
+    ],
+    [
+     3,
+     11040
+    ],
+    [
+     4,
+     13184
+    ],
+    [
+     5,
+     28448
+    ],
+    [
+     6,
+     75360
+    ],
+    [
+     7,
+     24128
+    ],
+    [
+     8,
+     38048
+    ]
+   ],
+   "change_points": [
+    22400,
+    31584,
+    42624,
+    55808,
+    84256,
+    159616,
+    183744
+   ],
+   "n_change_points": 7,
+   "eligible": true,
+   "segment_len_min": 9184,
+   "segment_len_median": 23264.0,
+   "segment_len_max": 75360
+  },
+  "S2": {
+   "raw_acc_len": 262560,
+   "label_len": 32820,
+   "mismatch_acc_minus_8x_labels": 0,
+   "n_labels_used": 32820,
+   "retained": 181696,
+   "nan_fraction_before_fill": 0.0,
+   "nan_fraction_per_channel": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "activity_sequence": [
+    [
+     1,
+     19200
+    ],
+    [
+     2,
+     8544
+    ],
+    [
+     3,
+     9728
+    ],
+    [
+     4,
+     12384
+    ],
+    [
+     5,
+     29440
+    ],
+    [
+     6,
+     39040
+    ],
+    [
+     7,
+     22048
+    ],
+    [
+     8,
+     41312
+    ]
+   ],
+   "change_points": [
+    19200,
+    27744,
+    37472,
+    49856,
+    79296,
+    118336,
+    140384
+   ],
+   "n_change_points": 7,
+   "eligible": true,
+   "segment_len_min": 8544,
+   "segment_len_median": 20624.0,
+   "segment_len_max": 41312
+  },
+  "S3": {
+   "raw_acc_len": 279712,
+   "label_len": 34964,
+   "mismatch_acc_minus_8x_labels": 0,
+   "n_labels_used": 34964,
+   "retained": 215200,
+   "nan_fraction_before_fill": 0.0,
+   "nan_fraction_per_channel": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "activity_sequence": [
+    [
+     1,
+     19200
+    ],
+    [
+     2,
+     13920
+    ],
+    [
+     3,
+     9376
+    ],
+    [
+     4,
+     12128
+    ],
+    [
+     5,
+     29120
+    ],
+    [
+     6,
+     69120
+    ],
+    [
+     7,
+     23616
+    ],
+    [
+     8,
+     38720
+    ]
+   ],
+   "change_points": [
+    19200,
+    33120,
+    42496,
+    54624,
+    83744,
+    152864,
+    176480
+   ],
+   "n_change_points": 7,
+   "eligible": true,
+   "segment_len_min": 9376,
+   "segment_len_median": 21408.0,
+   "segment_len_max": 69120
+  },
+  "S4": {
+   "raw_acc_len": 292800,
+   "label_len": 36600,
+   "mismatch_acc_minus_8x_labels": 0,
+   "n_labels_used": 36600,
+   "retained": 212224,
+   "nan_fraction_before_fill": 0.0,
+   "nan_fraction_per_channel": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "activity_sequence": [
+    [
+     1,
+     18240
+    ],
+    [
+     2,
+     16736
+    ],
+    [
+     3,
+     10496
+    ],
+    [
+     4,
+     15200
+    ],
+    [
+     5,
+     32224
+    ],
+    [
+     6,
+     60640
+    ],
+    [
+     7,
+     19008
+    ],
+    [
+     8,
+     39680
+    ]
+   ],
+   "change_points": [
+    18240,
+    34976,
+    45472,
+    60672,
+    92896,
+    153536,
+    172544
+   ],
+   "n_change_points": 7,
+   "eligible": true,
+   "segment_len_min": 10496,
+   "segment_len_median": 18624.0,
+   "segment_len_max": 60640
+  },
+  "S5": {
+   "raw_acc_len": 297760,
+   "label_len": 37220,
+   "mismatch_acc_minus_8x_labels": 0,
+   "n_labels_used": 37220,
+   "retained": 215392,
+   "nan_fraction_before_fill": 0.0,
+   "nan_fraction_per_channel": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "activity_sequence": [
+    [
+     1,
+     19200
+    ],
+    [
+     2,
+     14880
+    ],
+    [
+     3,
+     9280
+    ],
+    [
+     4,
+     13824
+    ],
+    [
+     5,
+     26560
+    ],
+    [
+     6,
+     72160
+    ],
+    [
+     7,
+     18848
+    ],
+    [
+     8,
+     40640
+    ]
+   ],
+   "change_points": [
+    19200,
+    34080,
+    43360,
+    57184,
+    83744,
+    155904,
+    174752
+   ],
+   "n_change_points": 7,
+   "eligible": true,
+   "segment_len_min": 9280,
+   "segment_len_median": 19024.0,
+   "segment_len_max": 72160
+  },
+  "S6": {
+   "raw_acc_len": 168000,
+   "label_len": 21000,
+   "mismatch_acc_minus_8x_labels": 0,
+   "n_labels_used": 21000,
+   "retained": 94496,
+   "nan_fraction_before_fill": 0.0,
+   "nan_fraction_per_channel": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "activity_sequence": [
+    [
+     1,
+     20256
+    ],
+    [
+     2,
+     13760
+    ],
+    [
+     3,
+     9888
+    ],
+    [
+     4,
+     17056
+    ],
+    [
+     5,
+     33536
+    ]
+   ],
+   "change_points": [
+    20256,
+    34016,
+    43904,
+    60960
+   ],
+   "n_change_points": 4,
+   "eligible": true,
+   "segment_len_min": 9888,
+   "segment_len_median": 17056.0,
+   "segment_len_max": 33536
+  },
+  "S7": {
+   "raw_acc_len": 298976,
+   "label_len": 37372,
+   "mismatch_acc_minus_8x_labels": 0,
+   "n_labels_used": 37372,
+   "retained": 228640,
+   "nan_fraction_before_fill": 0.0,
+   "nan_fraction_per_channel": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "activity_sequence": [
+    [
+     1,
+     19776
+    ],
+    [
+     2,
+     12992
+    ],
+    [
+     3,
+     8768
+    ],
+    [
+     4,
+     16096
+    ],
+    [
+     5,
+     33120
+    ],
+    [
+     6,
+     77600
+    ],
+    [
+     7,
+     22688
+    ],
+    [
+     8,
+     37600
+    ]
+   ],
+   "change_points": [
+    19776,
+    32768,
+    41536,
+    57632,
+    90752,
+    168352,
+    191040
+   ],
+   "n_change_points": 7,
+   "eligible": true,
+   "segment_len_min": 8768,
+   "segment_len_median": 21232.0,
+   "segment_len_max": 77600
+  },
+  "S8": {
+   "raw_acc_len": 258560,
+   "label_len": 32320,
+   "mismatch_acc_minus_8x_labels": 0,
+   "n_labels_used": 32320,
+   "retained": 191936,
+   "nan_fraction_before_fill": 0.0,
+   "nan_fraction_per_channel": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "activity_sequence": [
+    [
+     1,
+     19200
+    ],
+    [
+     2,
+     13184
+    ],
+    [
+     3,
+     10336
+    ],
+    [
+     4,
+     13440
+    ],
+    [
+     5,
+     24640
+    ],
+    [
+     6,
+     57600
+    ],
+    [
+     7,
+     15392
+    ],
+    [
+     8,
+     38144
+    ]
+   ],
+   "change_points": [
+    19200,
+    32384,
+    42720,
+    56160,
+    80800,
+    138400,
+    153792
+   ],
+   "n_change_points": 7,
+   "eligible": true,
+   "segment_len_min": 10336,
+   "segment_len_median": 17296.0,
+   "segment_len_max": 57600
+  },
+  "S9": {
+   "raw_acc_len": 273920,
+   "label_len": 34240,
+   "mismatch_acc_minus_8x_labels": 0,
+   "n_labels_used": 34240,
+   "retained": 209696,
+   "nan_fraction_before_fill": 0.0,
+   "nan_fraction_per_channel": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "activity_sequence": [
+    [
+     1,
+     19200
+    ],
+    [
+     2,
+     15456
+    ],
+    [
+     3,
+     9120
+    ],
+    [
+     4,
+     17728
+    ],
+    [
+     5,
+     30560
+    ],
+    [
+     6,
+     58944
+    ],
+    [
+     7,
+     18848
+    ],
+    [
+     8,
+     39840
+    ]
+   ],
+   "change_points": [
+    19200,
+    34656,
+    43776,
+    61504,
+    92064,
+    151008,
+    169856
+   ],
+   "n_change_points": 7,
+   "eligible": true,
+   "segment_len_min": 9120,
+   "segment_len_median": 19024.0,
+   "segment_len_max": 58944
+  },
+  "S10": {
+   "raw_acc_len": 340736,
+   "label_len": 42592,
+   "mismatch_acc_minus_8x_labels": 0,
+   "n_labels_used": 42592,
+   "retained": 227392,
+   "nan_fraction_before_fill": 0.0,
+   "nan_fraction_per_channel": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "activity_sequence": [
+    [
+     1,
+     19136
+    ],
+    [
+     2,
+     14944
+    ],
+    [
+     3,
+     9760
+    ],
+    [
+     4,
+     15616
+    ],
+    [
+     5,
+     29984
+    ],
+    [
+     6,
+     66688
+    ],
+    [
+     7,
+     34624
+    ],
+    [
+     8,
+     36640
+    ]
+   ],
+   "change_points": [
+    19136,
+    34080,
+    43840,
+    59456,
+    89440,
+    156128,
+    190752
+   ],
+   "n_change_points": 7,
+   "eligible": true,
+   "segment_len_min": 9760,
+   "segment_len_median": 24560.0,
+   "segment_len_max": 66688
+  },
+  "S11": {
+   "raw_acc_len": 289536,
+   "label_len": 36192,
+   "mismatch_acc_minus_8x_labels": 0,
+   "n_labels_used": 36192,
+   "retained": 224416,
+   "nan_fraction_before_fill": 0.0,
+   "nan_fraction_per_channel": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "activity_sequence": [
+    [
+     1,
+     19200
+    ],
+    [
+     2,
+     14624
+    ],
+    [
+     3,
+     10368
+    ],
+    [
+     4,
+     15680
+    ],
+    [
+     5,
+     27520
+    ],
+    [
+     6,
+     77056
+    ],
+    [
+     7,
+     20928
+    ],
+    [
+     8,
+     39040
+    ]
+   ],
+   "change_points": [
+    19200,
+    33824,
+    44192,
+    59872,
+    87392,
+    164448,
+    185376
+   ],
+   "n_change_points": 7,
+   "eligible": true,
+   "segment_len_min": 10368,
+   "segment_len_median": 20064.0,
+   "segment_len_max": 77056
+  },
+  "S12": {
+   "raw_acc_len": 253248,
+   "label_len": 31656,
+   "mismatch_acc_minus_8x_labels": 0,
+   "n_labels_used": 31656,
+   "retained": 189440,
+   "nan_fraction_before_fill": 0.0,
+   "nan_fraction_per_channel": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "activity_sequence": [
+    [
+     1,
+     19264
+    ],
+    [
+     2,
+     15488
+    ],
+    [
+     3,
+     8960
+    ],
+    [
+     4,
+     15360
+    ],
+    [
+     5,
+     28480
+    ],
+    [
+     6,
+     46720
+    ],
+    [
+     7,
+     16928
+    ],
+    [
+     8,
+     38240
+    ]
+   ],
+   "change_points": [
+    19264,
+    34752,
+    43712,
+    59072,
+    87552,
+    134272,
+    151200
+   ],
+   "n_change_points": 7,
+   "eligible": true,
+   "segment_len_min": 8960,
+   "segment_len_median": 18096.0,
+   "segment_len_max": 46720
+  },
+  "S13": {
+   "raw_acc_len": 292352,
+   "label_len": 36544,
+   "mismatch_acc_minus_8x_labels": 0,
+   "n_labels_used": 36544,
+   "retained": 215968,
+   "nan_fraction_before_fill": 0.0,
+   "nan_fraction_per_channel": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "activity_sequence": [
+    [
+     1,
+     19360
+    ],
+    [
+     2,
+     15904
+    ],
+    [
+     3,
+     9280
+    ],
+    [
+     4,
+     15936
+    ],
+    [
+     5,
+     28704
+    ],
+    [
+     6,
+     64896
+    ],
+    [
+     7,
+     22688
+    ],
+    [
+     8,
+     39200
+    ]
+   ],
+   "change_points": [
+    19360,
+    35264,
+    44544,
+    60480,
+    89184,
+    154080,
+    176768
+   ],
+   "n_change_points": 7,
+   "eligible": true,
+   "segment_len_min": 9280,
+   "segment_len_median": 21024.0,
+   "segment_len_max": 64896
+  },
+  "S14": {
+   "raw_acc_len": 286656,
+   "label_len": 35832,
+   "mismatch_acc_minus_8x_labels": 0,
+   "n_labels_used": 35832,
+   "retained": 204672,
+   "nan_fraction_before_fill": 0.0,
+   "nan_fraction_per_channel": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "activity_sequence": [
+    [
+     1,
+     19456
+    ],
+    [
+     2,
+     14592
+    ],
+    [
+     3,
+     10400
+    ],
+    [
+     4,
+     16064
+    ],
+    [
+     5,
+     30528
+    ],
+    [
+     6,
+     55392
+    ],
+    [
+     7,
+     19680
+    ],
+    [
+     8,
+     38560
+    ]
+   ],
+   "change_points": [
+    19456,
+    34048,
+    44448,
+    60512,
+    91040,
+    146432,
+    166112
+   ],
+   "n_change_points": 7,
+   "eligible": true,
+   "segment_len_min": 10400,
+   "segment_len_median": 19568.0,
+   "segment_len_max": 55392
+  },
+  "S15": {
+   "raw_acc_len": 254048,
+   "label_len": 31756,
+   "mismatch_acc_minus_8x_labels": 0,
+   "n_labels_used": 31756,
+   "retained": 188032,
+   "nan_fraction_before_fill": 0.0,
+   "nan_fraction_per_channel": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "activity_sequence": [
+    [
+     1,
+     19552
+    ],
+    [
+     2,
+     13408
+    ],
+    [
+     3,
+     11328
+    ],
+    [
+     4,
+     12960
+    ],
+    [
+     5,
+     25120
+    ],
+    [
+     6,
+     46080
+    ],
+    [
+     7,
+     21088
+    ],
+    [
+     8,
+     38496
+    ]
+   ],
+   "change_points": [
+    19552,
+    32960,
+    44288,
+    57248,
+    82368,
+    128448,
+    149536
+   ],
+   "n_change_points": 7,
+   "eligible": true,
+   "segment_len_min": 11328,
+   "segment_len_median": 20320.0,
+   "segment_len_max": 46080
+  }
+ },
+ "eligible_subjects": [
+  "S1",
+  "S2",
+  "S3",
+  "S4",
+  "S5",
+  "S6",
+  "S7",
+  "S8",
+  "S9",
+  "S10",
+  "S11",
+  "S12",
+  "S13",
+  "S14",
+  "S15"
+ ],
+ "total_retained_samples": 3020992,
+ "total_retained_samples_eligible": 3020992,
+ "total_change_points": 102,
+ "total_change_points_eligible": 102,
+ "layout_source": {
+  "document": "PPG_FieldStudy_readme.pdf (identical to readme.pdf) inside the UCI archive ppg+dalia.zip (id 495)",
+  "quotes": {
+   "wrist_acc_rate_and_unit": "ACC.csv: sampled at 32 Hz. The 3 data columns refer to the 3 accelerometer channels. Data is provided in units of 1/64g.  (Section III.2, Empatica E4 raw files; the readme states no separate unit for the ACC array inside SX.pkl, which is described as synchronised raw sensor data, so the pkl values are taken as recorded) EMPIRICAL NOTE (not from the documentation): in S1.pkl the wrist ACC values lie in [-2, 1.984375] in steps of 1/64, i.e. the pkl array is already in g (raw E4 counts divided by 64), not in the 1/64g integers of ACC.csv. No scaling was applied by the loader.",
+   "wrist_acc_rate_in_pkl": "Within SX.pkl, `data' -> `signal' -> `wrist' -> `ACC' includes the ACC-signal. The sampling rate is 32 Hz.  (Section I.2)",
+   "activity_rate": "an activity-signal with 4 Hz sampling rate (which is the lowest sampling rate across all recorded raw sensor data) was created.  (Section III.3, key `activity')",
+   "activity_ids": "Sitting (ID: 1); Ascending and descending stairs (ID: 2); Table soccer (ID: 3); Cycling (ID: 4); Driving a car (ID: 5); Lunch break (ID: 6); Walking (ID: 7); Working (ID: 8)  (Section II)",
+   "transient": "These transient periods have the activity ID: 0.  (Section II)",
+   "activity_key": "`activity': includes the activity labels, providing IDs 0...8 (see activity list in Section II).",
+   "pkl_keys": "This file is a dictionary, with the following keys: `activity', `label', `questionnaire', `rpeaks', `signal' (`chest': RespiBAN data; `wrist': Empatica E4 data (all the modalities: ACC, BVP, EDA, TEMP)), `subject'.  (Section III.3)",
+   "S6": "there has been a hardware issue during the data recording of subject S6. The file S6.pkl only includes the valid part of the recorded data, which is about the first 1.5 hour of the data collection protocol.",
+   "sync_deletions": "some data samples from the \"faster\" device were deleted, evenly spaced ... at most 1.2 seconds out of the over 9000 seconds (S9 and S10).  (Section III.3)"
+  },
+  "contradictions_with_expected_structure": "none; the readme mentions the dictionary as `data' -> ... in Section I.2 but SX.pkl itself is the dictionary (verified when loading)"
+ },
+ "allowed_unpickler_classes": [
+  "__builtin__.dict",
+  "__builtin__.float",
+  "__builtin__.int",
+  "__builtin__.list",
+  "__builtin__.object",
+  "__builtin__.set",
+  "__builtin__.str",
+  "__builtin__.tuple",
+  "_codecs.encode",
+  "builtins.bytes",
+  "builtins.dict",
+  "builtins.float",
+  "builtins.int",
+  "builtins.list",
+  "builtins.object",
+  "builtins.set",
+  "builtins.str",
+  "builtins.tuple",
+  "numpy._core.multiarray._reconstruct",
+  "numpy._core.multiarray.scalar",
+  "numpy.core.multiarray._reconstruct",
+  "numpy.core.multiarray.scalar",
+  "numpy.dtype",
+  "numpy.ndarray"
+ ],
+ "classes_actually_needed": {
+  "numpy.core.multiarray._reconstruct": 15,
+  "numpy.dtype": 15,
+  "numpy.ndarray": 15
+ },
+ "file_sizes_bytes": {
+  "zip_file": 2865111320,
+  "pkl": {
+   "S1": 1454035828,
+   "S2": 1276598361,
+   "S3": 1365790643,
+   "S4": 1435645404,
+   "S5": 1459596295,
+   "S6": 825860436,
+   "S7": 1465092431,
+   "S8": 1263659052,
+   "S9": 1346572259,
+   "S10": 1668779257,
+   "S11": 1418155321,
+   "S12": 1235620519,
+   "S13": 1422151676,
+   "S14": 1399178026,
+   "S15": 1242403295
+  },
+  "cache_npz": {
+   "S1": 4437072,
+   "S2": 3635152,
+   "S3": 4305232,
+   "S4": 4245712,
+   "S5": 4309072,
+   "S6": 1891127,
+   "S7": 4574032,
+   "S8": 3839952,
+   "S9": 4195152,
+   "S10": 4549072,
+   "S11": 4489552,
+   "S12": 3790032,
+   "S13": 4320592,
+   "S14": 4094672,
+   "S15": 3761872
+  }
+ },
+ "download_date": "2026-12-14",
+ "download_url": "https://archive.ics.uci.edu/static/public/495/ppg+dalia.zip",
+ "licence": "CC BY 4.0 (UCI repository id 495; Reiss et al., Sensors 2019)",
+ "all_checks_passed": true,
+ "detector_run": false
+}

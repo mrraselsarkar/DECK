@@ -1,0 +1,1 @@
+{"base": {}, "ar1": {"filt": "ar", "filt_p": 1}, "arA": {"filt": "ar"}, "arB": {"filt": "ar", "filt_ic": "bic"}, "arA9": {"filt": "ar", "filt_cap": 0.9}, "ar1c9": {"filt": "ar", "filt_p": 1, "filt_cap": 0.9}}

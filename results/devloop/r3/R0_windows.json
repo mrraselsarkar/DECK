@@ -1,0 +1,262 @@
+[
+ {
+  "arl0": 2500000.0,
+  "dep": {
+   "arl0": 2000.0,
+   "grow": 0,
+   "lag": null,
+   "m0": 400,
+   "n0": 1000,
+   "ref_cur_ratio": 1,
+   "stats": "lin,cov"
+  },
+  "lag": null,
+  "ld": {
+   "arl0": 2000.0,
+   "lag": 2,
+   "m0": 200,
+   "n0": 400,
+   "ref_cur_ratio": 1,
+   "run_rule": 0,
+   "stats": ""
+  },
+  "m0": 400,
+  "n0": 800,
+  "ref_cur_ratio": 1,
+  "stats": "lin,cov,wg"
+ },
+ {
+  "arl0": 100000.0,
+  "dep": {
+   "arl0": 2000.0,
+   "grow": 0,
+   "lag": null,
+   "m0": 400,
+   "n0": 1000,
+   "ref_cur_ratio": 1,
+   "stats": "lin,cov"
+  },
+  "lag": null,
+  "ld": {
+   "arl0": 2000.0,
+   "lag": 2,
+   "m0": 200,
+   "n0": 400,
+   "ref_cur_ratio": 1,
+   "run_rule": 0,
+   "stats": ""
+  },
+  "m0": 500,
+  "n0": 1000,
+  "ref_cur_ratio": 1,
+  "stats": "lin,cov,wg"
+ },
+ {
+  "arl0": 500000.0,
+  "dep": {
+   "arl0": 2000.0,
+   "grow": 0,
+   "lag": null,
+   "m0": 400,
+   "n0": 1000,
+   "ref_cur_ratio": 1,
+   "stats": "lin,cov"
+  },
+  "lag": null,
+  "ld": {
+   "arl0": 2000.0,
+   "lag": 2,
+   "m0": 200,
+   "n0": 400,
+   "ref_cur_ratio": 1,
+   "run_rule": 0,
+   "stats": ""
+  },
+  "m0": 500,
+  "n0": 1000,
+  "ref_cur_ratio": 1,
+  "stats": "lin,cov,wg"
+ },
+ {
+  "arl0": 2500000.0,
+  "dep": {
+   "arl0": 2000.0,
+   "grow": 0,
+   "lag": null,
+   "m0": 400,
+   "n0": 1000,
+   "ref_cur_ratio": 1,
+   "stats": "lin,cov"
+  },
+  "lag": null,
+  "ld": {
+   "arl0": 2000.0,
+   "lag": 2,
+   "m0": 200,
+   "n0": 400,
+   "ref_cur_ratio": 1,
+   "run_rule": 0,
+   "stats": ""
+  },
+  "m0": 500,
+  "n0": 1000,
+  "ref_cur_ratio": 1,
+  "stats": "lin,cov,wg"
+ },
+ {
+  "arl0": 100000.0,
+  "dep": {
+   "arl0": 2000.0,
+   "grow": 0,
+   "lag": null,
+   "m0": 400,
+   "n0": 1000,
+   "ref_cur_ratio": 1,
+   "stats": "lin,cov"
+  },
+  "lag": null,
+  "ld": {
+   "arl0": 2000.0,
+   "lag": 2,
+   "m0": 200,
+   "n0": 400,
+   "ref_cur_ratio": 1,
+   "run_rule": 0,
+   "stats": ""
+  },
+  "m0": 600,
+  "n0": 1200,
+  "ref_cur_ratio": 1,
+  "stats": "lin,cov,wg"
+ },
+ {
+  "arl0": 500000.0,
+  "dep": {
+   "arl0": 2000.0,
+   "grow": 0,
+   "lag": null,
+   "m0": 400,
+   "n0": 1000,
+   "ref_cur_ratio": 1,
+   "stats": "lin,cov"
+  },
+  "lag": null,
+  "ld": {
+   "arl0": 2000.0,
+   "lag": 2,
+   "m0": 200,
+   "n0": 400,
+   "ref_cur_ratio": 1,
+   "run_rule": 0,
+   "stats": ""
+  },
+  "m0": 600,
+  "n0": 1200,
+  "ref_cur_ratio": 1,
+  "stats": "lin,cov,wg"
+ },
+ {
+  "arl0": 2500000.0,
+  "dep": {
+   "arl0": 2000.0,
+   "grow": 0,
+   "lag": null,
+   "m0": 400,
+   "n0": 1000,
+   "ref_cur_ratio": 1,
+   "stats": "lin,cov"
+  },
+  "lag": null,
+  "ld": {
+   "arl0": 2000.0,
+   "lag": 2,
+   "m0": 200,
+   "n0": 400,
+   "ref_cur_ratio": 1,
+   "run_rule": 0,
+   "stats": ""
+  },
+  "m0": 600,
+  "n0": 1200,
+  "ref_cur_ratio": 1,
+  "stats": "lin,cov,wg"
+ },
+ {
+  "arl0": 100000.0,
+  "dep": {
+   "arl0": 2000.0,
+   "grow": 0,
+   "lag": null,
+   "m0": 400,
+   "n0": 1000,
+   "ref_cur_ratio": 1,
+   "stats": "lin,cov"
+  },
+  "lag": null,
+  "ld": {
+   "arl0": 2000.0,
+   "lag": 2,
+   "m0": 200,
+   "n0": 400,
+   "ref_cur_ratio": 1,
+   "run_rule": 0,
+   "stats": ""
+  },
+  "m0": 800,
+  "n0": 1600,
+  "ref_cur_ratio": 1,
+  "stats": "lin,cov,wg"
+ },
+ {
+  "arl0": 500000.0,
+  "dep": {
+   "arl0": 2000.0,
+   "grow": 0,
+   "lag": null,
+   "m0": 400,
+   "n0": 1000,
+   "ref_cur_ratio": 1,
+   "stats": "lin,cov"
+  },
+  "lag": null,
+  "ld": {
+   "arl0": 2000.0,
+   "lag": 2,
+   "m0": 200,
+   "n0": 400,
+   "ref_cur_ratio": 1,
+   "run_rule": 0,
+   "stats": ""
+  },
+  "m0": 800,
+  "n0": 1600,
+  "ref_cur_ratio": 1,
+  "stats": "lin,cov,wg"
+ },
+ {
+  "arl0": 2500000.0,
+  "dep": {
+   "arl0": 2000.0,
+   "grow": 0,
+   "lag": null,
+   "m0": 400,
+   "n0": 1000,
+   "ref_cur_ratio": 1,
+   "stats": "lin,cov"
+  },
+  "lag": null,
+  "ld": {
+   "arl0": 2000.0,
+   "lag": 2,
+   "m0": 200,
+   "n0": 400,
+   "ref_cur_ratio": 1,
+   "run_rule": 0,
+   "stats": ""
+  },
+  "m0": 800,
+  "n0": 1600,
+  "ref_cur_ratio": 1,
+  "stats": "lin,cov,wg"
+ }
+]

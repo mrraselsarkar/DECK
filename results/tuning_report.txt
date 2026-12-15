@@ -1,0 +1,24 @@
+ADWIN          F1=0.298 FA/1000=0.448 runs=80  {"delta": 0.01}
+CTM            F1=0.600 FA/1000=0.450 runs=80  {"arl0": 100000.0, "betting": "plugin"}
+Clock          F1=0.613 FA/1000=0.221 runs=80  {"period": 2000}
+DDM            F1=0.433 FA/1000=0.400 runs=80  {"drift_threshold": 1.5, "warm_start": 1000}
+DECK           F1=0.864 FA/1000=0.032 runs=80  {"arl0": 100000.0, "dep": {"arl0": 2000.0, "grow": 0, "m0": 400, "n0": 1000, "ref_cur_ratio": 1}, "m0": 400, "n0": 800, "ref_cur_ratio": 1}
+DECK|branch0   F1=0.909 FA/1000=0.013 runs=40  {"arl0": 100000.0, "m0": 400, "n0": 800, "ref_cur_ratio": 1}
+DECK|branch1   F1=0.818 FA/1000=0.052 runs=40  {"arl0": 2000.0, "m0": 400, "n0": 1000, "ref_cur_ratio": 1}
+DECK-one       F1=0.801 FA/1000=0.037 runs=80  {"arl0": 20000.0, "m0": 400, "n0": 800, "ref_cur_ratio": 1}
+DECK-v1        F1=0.767 FA/1000=0.042 runs=80  {"arl0": 20000.0, "m0": 240, "n0": 1200}
+DriftLens      F1=0.689 FA/1000=0.049 runs=80  {"margin": 0.0, "w": 500}
+EDDM           F1=0.118 FA/1000=2.534 runs=80  {"alpha": 0.95, "beta": 0.9}
+EI-kMeans      F1=0.693 FA/1000=0.098 runs=80  {"N": 2000, "W": 400, "arl0": 100000.0}
+FoMED-TKDE     F1=0.311 FA/1000=3.070 runs=80  {"alpha": 0.0001, "block": null}
+HDDM-A         F1=0.227 FA/1000=0.462 runs=80  {"drift_confidence": 1e-06, "warning_confidence": 4.9999999999999996e-06}
+HDDM-W         F1=0.484 FA/1000=0.234 runs=80  {"drift_confidence": 0.01, "lambda_val": 0.005, "warning_confidence": 0.05}
+KSWIN          F1=0.686 FA/1000=0.172 runs=80  {"alpha": 0.0001, "stat_size": 400, "window_size": 1600}
+NEWMA          F1=0.403 FA/1000=0.276 runs=80  {"B": 400, "arl0": 2000.0, "burnin": 1000}
+PH             F1=0.359 FA/1000=0.350 runs=80  {"delta": 0.0005, "threshold": 50.0}
+QT-EWMA        F1=0.672 FA/1000=0.165 runs=80  {"K": 32, "N": 2000, "arl0": 20000.0, "lam": 0.01}
+QuantTree      F1=0.669 FA/1000=0.240 runs=80  {"K": 32, "N": 1000, "arl0": 20000.0, "nu": 512}
+Raw-MMD        F1=0.750 FA/1000=0.113 runs=80  {"arl0": 500000.0, "m0": 600, "n0": 1200, "ref_cur_ratio": 1}
+STEPD          F1=0.538 FA/1000=0.229 runs=80  {"alpha_drift": 0.3, "window": 800}
+Scan-B         F1=0.669 FA/1000=0.124 runs=80  {"B0": 400, "arl0": 12500000.0, "burnin": 2000}
+WB-MMD         F1=0.803 FA/1000=0.033 runs=80  {"arl0": 20000.0, "l": "auto", "m0": 400, "n0": 1000}

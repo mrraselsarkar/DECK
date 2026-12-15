@@ -1,0 +1,1224 @@
+{
+ "subjects": {
+  "subject101": {
+   "raw_rows": 376417,
+   "retained_rows": 249957,
+   "nan_total_before_fill": 25038,
+   "nan_fraction_per_channel": {
+    "hand_acc16_x": 0.005432934464727934,
+    "hand_acc16_y": 0.005432934464727934,
+    "hand_acc16_z": 0.005432934464727934,
+    "hand_gyro_x": 0.005432934464727934,
+    "hand_gyro_y": 0.005432934464727934,
+    "hand_gyro_z": 0.005432934464727934,
+    "hand_mag_x": 0.005432934464727934,
+    "hand_mag_y": 0.005432934464727934,
+    "hand_mag_z": 0.005432934464727934,
+    "chest_acc16_x": 0.0013042243265841726,
+    "chest_acc16_y": 0.0013042243265841726,
+    "chest_acc16_z": 0.0013042243265841726,
+    "chest_gyro_x": 0.0013042243265841726,
+    "chest_gyro_y": 0.0013042243265841726,
+    "chest_gyro_z": 0.0013042243265841726,
+    "chest_mag_x": 0.0013042243265841726,
+    "chest_mag_y": 0.0013042243265841726,
+    "chest_mag_z": 0.0013042243265841726,
+    "ankle_acc16_x": 0.00439275555395528,
+    "ankle_acc16_y": 0.00439275555395528,
+    "ankle_acc16_z": 0.00439275555395528,
+    "ankle_gyro_x": 0.00439275555395528,
+    "ankle_gyro_y": 0.00439275555395528,
+    "ankle_gyro_z": 0.00439275555395528,
+    "ankle_mag_x": 0.00439275555395528,
+    "ankle_mag_y": 0.00439275555395528,
+    "ankle_mag_z": 0.00439275555395528
+   },
+   "longest_nan_run_per_channel": {
+    "hand_acc16_x": 10,
+    "hand_acc16_y": 10,
+    "hand_acc16_z": 10,
+    "hand_gyro_x": 10,
+    "hand_gyro_y": 10,
+    "hand_gyro_z": 10,
+    "hand_mag_x": 10,
+    "hand_mag_y": 10,
+    "hand_mag_z": 10,
+    "chest_acc16_x": 12,
+    "chest_acc16_y": 12,
+    "chest_acc16_z": 12,
+    "chest_gyro_x": 12,
+    "chest_gyro_y": 12,
+    "chest_gyro_z": 12,
+    "chest_mag_x": 12,
+    "chest_mag_y": 12,
+    "chest_mag_z": 12,
+    "ankle_acc16_x": 24,
+    "ankle_acc16_y": 24,
+    "ankle_acc16_z": 24,
+    "ankle_gyro_x": 24,
+    "ankle_gyro_y": 24,
+    "ankle_gyro_z": 24,
+    "ankle_mag_x": 24,
+    "ankle_mag_y": 24,
+    "ankle_mag_z": 24
+   },
+   "longest_nan_run": 24,
+   "activity_sequence": [
+    [
+     1,
+     27187
+    ],
+    [
+     2,
+     23480
+    ],
+    [
+     3,
+     21717
+    ],
+    [
+     17,
+     23573
+    ],
+    [
+     16,
+     22941
+    ],
+    [
+     12,
+     8120
+    ],
+    [
+     13,
+     7480
+    ],
+    [
+     12,
+     7770
+    ],
+    [
+     13,
+     7419
+    ],
+    [
+     4,
+     22253
+    ],
+    [
+     7,
+     20265
+    ],
+    [
+     6,
+     23575
+    ],
+    [
+     5,
+     21265
+    ],
+    [
+     24,
+     12912
+    ]
+   ],
+   "change_points": [
+    27187,
+    50667,
+    72384,
+    95957,
+    118898,
+    127018,
+    134498,
+    142268,
+    149687,
+    171940,
+    192205,
+    215780,
+    237045
+   ],
+   "n_change_points": 13,
+   "eligible": true,
+   "segment_length_min": 7419,
+   "segment_length_median": 21491.0,
+   "segment_length_max": 27187
+  },
+  "subject102": {
+   "raw_rows": 447000,
+   "retained_rows": 263349,
+   "nan_total_before_fill": 38430,
+   "nan_fraction_per_channel": {
+    "hand_acc16_x": 0.009291852256891046,
+    "hand_acc16_y": 0.009291852256891046,
+    "hand_acc16_z": 0.009291852256891046,
+    "hand_gyro_x": 0.009291852256891046,
+    "hand_gyro_y": 0.009291852256891046,
+    "hand_gyro_z": 0.009291852256891046,
+    "hand_mag_x": 0.009291852256891046,
+    "hand_mag_y": 0.009291852256891046,
+    "hand_mag_z": 0.009291852256891046,
+    "chest_acc16_x": 0.0009341216408644043,
+    "chest_acc16_y": 0.0009341216408644043,
+    "chest_acc16_z": 0.0009341216408644043,
+    "chest_gyro_x": 0.0009341216408644043,
+    "chest_gyro_y": 0.0009341216408644043,
+    "chest_gyro_z": 0.0009341216408644043,
+    "chest_mag_x": 0.0009341216408644043,
+    "chest_mag_y": 0.0009341216408644043,
+    "chest_mag_z": 0.0009341216408644043,
+    "ankle_acc16_x": 0.005988251331882787,
+    "ankle_acc16_y": 0.005988251331882787,
+    "ankle_acc16_z": 0.005988251331882787,
+    "ankle_gyro_x": 0.005988251331882787,
+    "ankle_gyro_y": 0.005988251331882787,
+    "ankle_gyro_z": 0.005988251331882787,
+    "ankle_mag_x": 0.005988251331882787,
+    "ankle_mag_y": 0.005988251331882787,
+    "ankle_mag_z": 0.005988251331882787
+   },
+   "longest_nan_run_per_channel": {
+    "hand_acc16_x": 11,
+    "hand_acc16_y": 11,
+    "hand_acc16_z": 11,
+    "hand_gyro_x": 11,
+    "hand_gyro_y": 11,
+    "hand_gyro_z": 11,
+    "hand_mag_x": 11,
+    "hand_mag_y": 11,
+    "hand_mag_z": 11,
+    "chest_acc16_x": 28,
+    "chest_acc16_y": 28,
+    "chest_acc16_z": 28,
+    "chest_gyro_x": 28,
+    "chest_gyro_y": 28,
+    "chest_gyro_z": 28,
+    "chest_mag_x": 28,
+    "chest_mag_y": 28,
+    "chest_mag_z": 28,
+    "ankle_acc16_x": 13,
+    "ankle_acc16_y": 13,
+    "ankle_acc16_z": 13,
+    "ankle_gyro_x": 13,
+    "ankle_gyro_y": 13,
+    "ankle_gyro_z": 13,
+    "ankle_mag_x": 13,
+    "ankle_mag_y": 13,
+    "ankle_mag_z": 13
+   },
+   "longest_nan_run": 28,
+   "activity_sequence": [
+    [
+     1,
+     23430
+    ],
+    [
+     2,
+     22345
+    ],
+    [
+     3,
+     25576
+    ],
+    [
+     17,
+     28880
+    ],
+    [
+     16,
+     20683
+    ],
+    [
+     12,
+     8725
+    ],
+    [
+     13,
+     7791
+    ],
+    [
+     12,
+     8617
+    ],
+    [
+     13,
+     7422
+    ],
+    [
+     4,
+     32533
+    ],
+    [
+     7,
+     29739
+    ],
+    [
+     6,
+     25108
+    ],
+    [
+     5,
+     9238
+    ],
+    [
+     24,
+     13262
+    ]
+   ],
+   "change_points": [
+    23430,
+    45775,
+    71351,
+    100231,
+    120914,
+    129639,
+    137430,
+    146047,
+    153469,
+    186002,
+    215741,
+    240849,
+    250087
+   ],
+   "n_change_points": 13,
+   "eligible": true,
+   "segment_length_min": 7422,
+   "segment_length_median": 21514.0,
+   "segment_length_max": 32533
+  },
+  "subject103": {
+   "raw_rows": 252833,
+   "retained_rows": 174338,
+   "nan_total_before_fill": 9207,
+   "nan_fraction_per_channel": {
+    "hand_acc16_x": 0.002793424267801627,
+    "hand_acc16_y": 0.002793424267801627,
+    "hand_acc16_z": 0.002793424267801627,
+    "hand_gyro_x": 0.002793424267801627,
+    "hand_gyro_y": 0.002793424267801627,
+    "hand_gyro_z": 0.002793424267801627,
+    "hand_mag_x": 0.002793424267801627,
+    "hand_mag_y": 0.002793424267801627,
+    "hand_mag_z": 0.002793424267801627,
+    "chest_acc16_x": 0.0007227339994722895,
+    "chest_acc16_y": 0.0007227339994722895,
+    "chest_acc16_z": 0.0007227339994722895,
+    "chest_gyro_x": 0.0007227339994722895,
+    "chest_gyro_y": 0.0007227339994722895,
+    "chest_gyro_z": 0.0007227339994722895,
+    "chest_mag_x": 0.0007227339994722895,
+    "chest_mag_y": 0.0007227339994722895,
+    "chest_mag_z": 0.0007227339994722895,
+    "ankle_acc16_x": 0.002351753490346339,
+    "ankle_acc16_y": 0.002351753490346339,
+    "ankle_acc16_z": 0.002351753490346339,
+    "ankle_gyro_x": 0.002351753490346339,
+    "ankle_gyro_y": 0.002351753490346339,
+    "ankle_gyro_z": 0.002351753490346339,
+    "ankle_mag_x": 0.002351753490346339,
+    "ankle_mag_y": 0.002351753490346339,
+    "ankle_mag_z": 0.002351753490346339
+   },
+   "longest_nan_run_per_channel": {
+    "hand_acc16_x": 9,
+    "hand_acc16_y": 9,
+    "hand_acc16_z": 9,
+    "hand_gyro_x": 9,
+    "hand_gyro_y": 9,
+    "hand_gyro_z": 9,
+    "hand_mag_x": 9,
+    "hand_mag_y": 9,
+    "hand_mag_z": 9,
+    "chest_acc16_x": 8,
+    "chest_acc16_y": 8,
+    "chest_acc16_z": 8,
+    "chest_gyro_x": 8,
+    "chest_gyro_y": 8,
+    "chest_gyro_z": 8,
+    "chest_mag_x": 8,
+    "chest_mag_y": 8,
+    "chest_mag_z": 8,
+    "ankle_acc16_x": 17,
+    "ankle_acc16_y": 17,
+    "ankle_acc16_z": 17,
+    "ankle_gyro_x": 17,
+    "ankle_gyro_y": 17,
+    "ankle_gyro_z": 17,
+    "ankle_mag_x": 17,
+    "ankle_mag_y": 17,
+    "ankle_mag_z": 17
+   },
+   "longest_nan_run": 17,
+   "activity_sequence": [
+    [
+     1,
+     22044
+    ],
+    [
+     2,
+     28761
+    ],
+    [
+     3,
+     20533
+    ],
+    [
+     17,
+     27975
+    ],
+    [
+     16,
+     20325
+    ],
+    [
+     13,
+     5764
+    ],
+    [
+     12,
+     5435
+    ],
+    [
+     13,
+     4867
+    ],
+    [
+     12,
+     4954
+    ],
+    [
+     13,
+     4644
+    ],
+    [
+     4,
+     29036
+    ]
+   ],
+   "change_points": [
+    22044,
+    50805,
+    71338,
+    99313,
+    119638,
+    125402,
+    130837,
+    135704,
+    140658,
+    145302
+   ],
+   "n_change_points": 10,
+   "eligible": true,
+   "segment_length_min": 4644,
+   "segment_length_median": 20325.0,
+   "segment_length_max": 29036
+  },
+  "subject104": {
+   "raw_rows": 329576,
+   "retained_rows": 231421,
+   "nan_total_before_fill": 27927,
+   "nan_fraction_per_channel": {
+    "hand_acc16_x": 0.009329317564093146,
+    "hand_acc16_y": 0.009329317564093146,
+    "hand_acc16_z": 0.009329317564093146,
+    "hand_gyro_x": 0.009329317564093146,
+    "hand_gyro_y": 0.009329317564093146,
+    "hand_gyro_z": 0.009329317564093146,
+    "hand_mag_x": 0.009329317564093146,
+    "hand_mag_y": 0.009329317564093146,
+    "hand_mag_z": 0.009329317564093146,
+    "chest_acc16_x": 0.0005055720958772108,
+    "chest_acc16_y": 0.0005055720958772108,
+    "chest_acc16_z": 0.0005055720958772108,
+    "chest_gyro_x": 0.0005055720958772108,
+    "chest_gyro_y": 0.0005055720958772108,
+    "chest_gyro_z": 0.0005055720958772108,
+    "chest_mag_x": 0.0005055720958772108,
+    "chest_mag_y": 0.0005055720958772108,
+    "chest_mag_z": 0.0005055720958772108,
+    "ankle_acc16_x": 0.003573573703337208,
+    "ankle_acc16_y": 0.003573573703337208,
+    "ankle_acc16_z": 0.003573573703337208,
+    "ankle_gyro_x": 0.003573573703337208,
+    "ankle_gyro_y": 0.003573573703337208,
+    "ankle_gyro_z": 0.003573573703337208,
+    "ankle_mag_x": 0.003573573703337208,
+    "ankle_mag_y": 0.003573573703337208,
+    "ankle_mag_z": 0.003573573703337208
+   },
+   "longest_nan_run_per_channel": {
+    "hand_acc16_x": 12,
+    "hand_acc16_y": 12,
+    "hand_acc16_z": 12,
+    "hand_gyro_x": 12,
+    "hand_gyro_y": 12,
+    "hand_gyro_z": 12,
+    "hand_mag_x": 12,
+    "hand_mag_y": 12,
+    "hand_mag_z": 12,
+    "chest_acc16_x": 5,
+    "chest_acc16_y": 5,
+    "chest_acc16_z": 5,
+    "chest_gyro_x": 5,
+    "chest_gyro_y": 5,
+    "chest_gyro_z": 5,
+    "chest_mag_x": 5,
+    "chest_mag_y": 5,
+    "chest_mag_z": 5,
+    "ankle_acc16_x": 12,
+    "ankle_acc16_y": 12,
+    "ankle_acc16_z": 12,
+    "ankle_gyro_x": 12,
+    "ankle_gyro_y": 12,
+    "ankle_gyro_z": 12,
+    "ankle_mag_x": 12,
+    "ankle_mag_y": 12,
+    "ankle_mag_z": 12
+   },
+   "longest_nan_run": 12,
+   "activity_sequence": [
+    [
+     1,
+     23047
+    ],
+    [
+     2,
+     25492
+    ],
+    [
+     3,
+     24706
+    ],
+    [
+     17,
+     24995
+    ],
+    [
+     16,
+     20037
+    ],
+    [
+     12,
+     8535
+    ],
+    [
+     13,
+     7328
+    ],
+    [
+     12,
+     8159
+    ],
+    [
+     13,
+     6957
+    ],
+    [
+     4,
+     31932
+    ],
+    [
+     7,
+     27533
+    ],
+    [
+     6,
+     22699
+    ],
+    [
+     5,
+     1
+    ]
+   ],
+   "change_points": [
+    23047,
+    48539,
+    73245,
+    98240,
+    118277,
+    126812,
+    134140,
+    142299,
+    149256,
+    181188,
+    208721,
+    231420
+   ],
+   "n_change_points": 12,
+   "eligible": true,
+   "segment_length_min": 1,
+   "segment_length_median": 22699.0,
+   "segment_length_max": 31932
+  },
+  "subject105": {
+   "raw_rows": 374783,
+   "retained_rows": 272442,
+   "nan_total_before_fill": 29484,
+   "nan_fraction_per_channel": {
+    "hand_acc16_x": 0.005215789048678251,
+    "hand_acc16_y": 0.005215789048678251,
+    "hand_acc16_z": 0.005215789048678251,
+    "hand_gyro_x": 0.005215789048678251,
+    "hand_gyro_y": 0.005215789048678251,
+    "hand_gyro_z": 0.005215789048678251,
+    "hand_mag_x": 0.005215789048678251,
+    "hand_mag_y": 0.005215789048678251,
+    "hand_mag_z": 0.005215789048678251,
+    "chest_acc16_x": 0.0010754582626760925,
+    "chest_acc16_y": 0.0010754582626760925,
+    "chest_acc16_z": 0.0010754582626760925,
+    "chest_gyro_x": 0.0010754582626760925,
+    "chest_gyro_y": 0.0010754582626760925,
+    "chest_gyro_z": 0.0010754582626760925,
+    "chest_mag_x": 0.0010754582626760925,
+    "chest_mag_y": 0.0010754582626760925,
+    "chest_mag_z": 0.0010754582626760925,
+    "ankle_acc16_x": 0.0057333303969285205,
+    "ankle_acc16_y": 0.0057333303969285205,
+    "ankle_acc16_z": 0.0057333303969285205,
+    "ankle_gyro_x": 0.0057333303969285205,
+    "ankle_gyro_y": 0.0057333303969285205,
+    "ankle_gyro_z": 0.0057333303969285205,
+    "ankle_mag_x": 0.0057333303969285205,
+    "ankle_mag_y": 0.0057333303969285205,
+    "ankle_mag_z": 0.0057333303969285205
+   },
+   "longest_nan_run_per_channel": {
+    "hand_acc16_x": 28,
+    "hand_acc16_y": 28,
+    "hand_acc16_z": 28,
+    "hand_gyro_x": 28,
+    "hand_gyro_y": 28,
+    "hand_gyro_z": 28,
+    "hand_mag_x": 28,
+    "hand_mag_y": 28,
+    "hand_mag_z": 28,
+    "chest_acc16_x": 27,
+    "chest_acc16_y": 27,
+    "chest_acc16_z": 27,
+    "chest_gyro_x": 27,
+    "chest_gyro_y": 27,
+    "chest_gyro_z": 27,
+    "chest_mag_x": 27,
+    "chest_mag_y": 27,
+    "chest_mag_z": 27,
+    "ankle_acc16_x": 38,
+    "ankle_acc16_y": 38,
+    "ankle_acc16_z": 38,
+    "ankle_gyro_x": 38,
+    "ankle_gyro_y": 38,
+    "ankle_gyro_z": 38,
+    "ankle_mag_x": 38,
+    "ankle_mag_y": 38,
+    "ankle_mag_z": 38
+   },
+   "longest_nan_run": 38,
+   "activity_sequence": [
+    [
+     1,
+     23699
+    ],
+    [
+     2,
+     26864
+    ],
+    [
+     3,
+     22132
+    ],
+    [
+     17,
+     33034
+    ],
+    [
+     16,
+     24445
+    ],
+    [
+     12,
+     6110
+    ],
+    [
+     13,
+     6982
+    ],
+    [
+     12,
+     8171
+    ],
+    [
+     13,
+     5745
+    ],
+    [
+     4,
+     32033
+    ],
+    [
+     7,
+     26271
+    ],
+    [
+     6,
+     24577
+    ],
+    [
+     5,
+     24646
+    ],
+    [
+     24,
+     7733
+    ]
+   ],
+   "change_points": [
+    23699,
+    50563,
+    72695,
+    105729,
+    130174,
+    136284,
+    143266,
+    151437,
+    157182,
+    189215,
+    215486,
+    240063,
+    264709
+   ],
+   "n_change_points": 13,
+   "eligible": true,
+   "segment_length_min": 5745,
+   "segment_length_median": 24072.0,
+   "segment_length_max": 33034
+  },
+  "subject106": {
+   "raw_rows": 361817,
+   "retained_rows": 250096,
+   "nan_total_before_fill": 18729,
+   "nan_fraction_per_channel": {
+    "hand_acc16_x": 0.003410690294926748,
+    "hand_acc16_y": 0.003410690294926748,
+    "hand_acc16_z": 0.003410690294926748,
+    "hand_gyro_x": 0.003410690294926748,
+    "hand_gyro_y": 0.003410690294926748,
+    "hand_gyro_z": 0.003410690294926748,
+    "hand_mag_x": 0.003410690294926748,
+    "hand_mag_y": 0.003410690294926748,
+    "hand_mag_z": 0.003410690294926748,
+    "chest_acc16_x": 0.0009676284306826178,
+    "chest_acc16_y": 0.0009676284306826178,
+    "chest_acc16_z": 0.0009676284306826178,
+    "chest_gyro_x": 0.0009676284306826178,
+    "chest_gyro_y": 0.0009676284306826178,
+    "chest_gyro_z": 0.0009676284306826178,
+    "chest_mag_x": 0.0009676284306826178,
+    "chest_mag_y": 0.0009676284306826178,
+    "chest_mag_z": 0.0009676284306826178,
+    "ankle_acc16_x": 0.003942486085343228,
+    "ankle_acc16_y": 0.003942486085343228,
+    "ankle_acc16_z": 0.003942486085343228,
+    "ankle_gyro_x": 0.003942486085343228,
+    "ankle_gyro_y": 0.003942486085343228,
+    "ankle_gyro_z": 0.003942486085343228,
+    "ankle_mag_x": 0.003942486085343228,
+    "ankle_mag_y": 0.003942486085343228,
+    "ankle_mag_z": 0.003942486085343228
+   },
+   "longest_nan_run_per_channel": {
+    "hand_acc16_x": 18,
+    "hand_acc16_y": 18,
+    "hand_acc16_z": 18,
+    "hand_gyro_x": 18,
+    "hand_gyro_y": 18,
+    "hand_gyro_z": 18,
+    "hand_mag_x": 18,
+    "hand_mag_y": 18,
+    "hand_mag_z": 18,
+    "chest_acc16_x": 18,
+    "chest_acc16_y": 18,
+    "chest_acc16_z": 18,
+    "chest_gyro_x": 18,
+    "chest_gyro_y": 18,
+    "chest_gyro_z": 18,
+    "chest_mag_x": 18,
+    "chest_mag_y": 18,
+    "chest_mag_z": 18,
+    "ankle_acc16_x": 57,
+    "ankle_acc16_y": 57,
+    "ankle_acc16_z": 57,
+    "ankle_gyro_x": 57,
+    "ankle_gyro_y": 57,
+    "ankle_gyro_z": 57,
+    "ankle_mag_x": 57,
+    "ankle_mag_y": 57,
+    "ankle_mag_z": 57
+   },
+   "longest_nan_run": 57,
+   "activity_sequence": [
+    [
+     1,
+     23340
+    ],
+    [
+     2,
+     23041
+    ],
+    [
+     3,
+     24356
+    ],
+    [
+     17,
+     37744
+    ],
+    [
+     16,
+     21078
+    ],
+    [
+     12,
+     6232
+    ],
+    [
+     13,
+     6173
+    ],
+    [
+     12,
+     7059
+    ],
+    [
+     13,
+     5099
+    ],
+    [
+     4,
+     25721
+    ],
+    [
+     7,
+     26686
+    ],
+    [
+     6,
+     20486
+    ],
+    [
+     5,
+     22825
+    ],
+    [
+     24,
+     256
+    ]
+   ],
+   "change_points": [
+    23340,
+    46381,
+    70737,
+    108481,
+    129559,
+    135791,
+    141964,
+    149023,
+    154122,
+    179843,
+    206529,
+    227015,
+    249840
+   ],
+   "n_change_points": 13,
+   "eligible": true,
+   "segment_length_min": 256,
+   "segment_length_median": 21951.5,
+   "segment_length_max": 37744
+  },
+  "subject107": {
+   "raw_rows": 313599,
+   "retained_rows": 232776,
+   "nan_total_before_fill": 22239,
+   "nan_fraction_per_channel": {
+    "hand_acc16_x": 0.005975701962401622,
+    "hand_acc16_y": 0.005975701962401622,
+    "hand_acc16_z": 0.005975701962401622,
+    "hand_gyro_x": 0.005975701962401622,
+    "hand_gyro_y": 0.005975701962401622,
+    "hand_gyro_z": 0.005975701962401622,
+    "hand_mag_x": 0.005975701962401622,
+    "hand_mag_y": 0.005975701962401622,
+    "hand_mag_z": 0.005975701962401622,
+    "chest_acc16_x": 0.0009622985187476372,
+    "chest_acc16_y": 0.0009622985187476372,
+    "chest_acc16_z": 0.0009622985187476372,
+    "chest_gyro_x": 0.0009622985187476372,
+    "chest_gyro_y": 0.0009622985187476372,
+    "chest_gyro_z": 0.0009622985187476372,
+    "chest_mag_x": 0.0009622985187476372,
+    "chest_mag_y": 0.0009622985187476372,
+    "chest_mag_z": 0.0009622985187476372,
+    "ankle_acc16_x": 0.0036773550537856138,
+    "ankle_acc16_y": 0.0036773550537856138,
+    "ankle_acc16_z": 0.0036773550537856138,
+    "ankle_gyro_x": 0.0036773550537856138,
+    "ankle_gyro_y": 0.0036773550537856138,
+    "ankle_gyro_z": 0.0036773550537856138,
+    "ankle_mag_x": 0.0036773550537856138,
+    "ankle_mag_y": 0.0036773550537856138,
+    "ankle_mag_z": 0.0036773550537856138
+   },
+   "longest_nan_run_per_channel": {
+    "hand_acc16_x": 17,
+    "hand_acc16_y": 17,
+    "hand_acc16_z": 17,
+    "hand_gyro_x": 17,
+    "hand_gyro_y": 17,
+    "hand_gyro_z": 17,
+    "hand_mag_x": 17,
+    "hand_mag_y": 17,
+    "hand_mag_z": 17,
+    "chest_acc16_x": 18,
+    "chest_acc16_y": 18,
+    "chest_acc16_z": 18,
+    "chest_gyro_x": 18,
+    "chest_gyro_y": 18,
+    "chest_gyro_z": 18,
+    "chest_mag_x": 18,
+    "chest_mag_y": 18,
+    "chest_mag_z": 18,
+    "ankle_acc16_x": 19,
+    "ankle_acc16_y": 19,
+    "ankle_acc16_z": 19,
+    "ankle_gyro_x": 19,
+    "ankle_gyro_y": 19,
+    "ankle_gyro_z": 19,
+    "ankle_mag_x": 19,
+    "ankle_mag_y": 19,
+    "ankle_mag_z": 19
+   },
+   "longest_nan_run": 19,
+   "activity_sequence": [
+    [
+     1,
+     25611
+    ],
+    [
+     2,
+     12282
+    ],
+    [
+     3,
+     25751
+    ],
+    [
+     17,
+     29499
+    ],
+    [
+     16,
+     21552
+    ],
+    [
+     12,
+     9102
+    ],
+    [
+     13,
+     6290
+    ],
+    [
+     12,
+     8544
+    ],
+    [
+     13,
+     5328
+    ],
+    [
+     4,
+     33720
+    ],
+    [
+     7,
+     28725
+    ],
+    [
+     6,
+     22680
+    ],
+    [
+     5,
+     3692
+    ]
+   ],
+   "change_points": [
+    25611,
+    37893,
+    63644,
+    93143,
+    114695,
+    123797,
+    130087,
+    138631,
+    143959,
+    177679,
+    206404,
+    229084
+   ],
+   "n_change_points": 12,
+   "eligible": true,
+   "segment_length_min": 3692,
+   "segment_length_median": 21552.0,
+   "segment_length_max": 33720
+  },
+  "subject108": {
+   "raw_rows": 408031,
+   "retained_rows": 262102,
+   "nan_total_before_fill": 27360,
+   "nan_fraction_per_channel": {
+    "hand_acc16_x": 0.0038382003952659653,
+    "hand_acc16_y": 0.0038382003952659653,
+    "hand_acc16_z": 0.0038382003952659653,
+    "hand_gyro_x": 0.0038382003952659653,
+    "hand_gyro_y": 0.0038382003952659653,
+    "hand_gyro_z": 0.0038382003952659653,
+    "hand_mag_x": 0.0038382003952659653,
+    "hand_mag_y": 0.0038382003952659653,
+    "hand_mag_z": 0.0038382003952659653,
+    "chest_acc16_x": 0.0032277510282256528,
+    "chest_acc16_y": 0.0032277510282256528,
+    "chest_acc16_z": 0.0032277510282256528,
+    "chest_gyro_x": 0.0032277510282256528,
+    "chest_gyro_y": 0.0032277510282256528,
+    "chest_gyro_z": 0.0032277510282256528,
+    "chest_mag_x": 0.0032277510282256528,
+    "chest_mag_y": 0.0032277510282256528,
+    "chest_mag_z": 0.0032277510282256528,
+    "ankle_acc16_x": 0.004532586550274321,
+    "ankle_acc16_y": 0.004532586550274321,
+    "ankle_acc16_z": 0.004532586550274321,
+    "ankle_gyro_x": 0.004532586550274321,
+    "ankle_gyro_y": 0.004532586550274321,
+    "ankle_gyro_z": 0.004532586550274321,
+    "ankle_mag_x": 0.004532586550274321,
+    "ankle_mag_y": 0.004532586550274321,
+    "ankle_mag_z": 0.004532586550274321
+   },
+   "longest_nan_run_per_channel": {
+    "hand_acc16_x": 24,
+    "hand_acc16_y": 24,
+    "hand_acc16_z": 24,
+    "hand_gyro_x": 24,
+    "hand_gyro_y": 24,
+    "hand_gyro_z": 24,
+    "hand_mag_x": 24,
+    "hand_mag_y": 24,
+    "hand_mag_z": 24,
+    "chest_acc16_x": 25,
+    "chest_acc16_y": 25,
+    "chest_acc16_z": 25,
+    "chest_gyro_x": 25,
+    "chest_gyro_y": 25,
+    "chest_gyro_z": 25,
+    "chest_mag_x": 25,
+    "chest_mag_y": 25,
+    "chest_mag_z": 25,
+    "ankle_acc16_x": 24,
+    "ankle_acc16_y": 24,
+    "ankle_acc16_z": 24,
+    "ankle_gyro_x": 24,
+    "ankle_gyro_y": 24,
+    "ankle_gyro_z": 24,
+    "ankle_mag_x": 24,
+    "ankle_mag_y": 24,
+    "ankle_mag_z": 24
+   },
+   "longest_nan_run": 25,
+   "activity_sequence": [
+    [
+     1,
+     24165
+    ],
+    [
+     2,
+     22923
+    ],
+    [
+     3,
+     25160
+    ],
+    [
+     17,
+     32990
+    ],
+    [
+     16,
+     24292
+    ],
+    [
+     12,
+     5901
+    ],
+    [
+     13,
+     4846
+    ],
+    [
+     12,
+     5782
+    ],
+    [
+     13,
+     4809
+    ],
+    [
+     4,
+     31533
+    ],
+    [
+     6,
+     25475
+    ],
+    [
+     7,
+     28888
+    ],
+    [
+     5,
+     16532
+    ],
+    [
+     24,
+     8806
+    ]
+   ],
+   "change_points": [
+    24165,
+    47088,
+    72248,
+    105238,
+    129530,
+    135431,
+    140277,
+    146059,
+    150868,
+    182401,
+    207876,
+    236764,
+    253296
+   ],
+   "n_change_points": 13,
+   "eligible": true,
+   "segment_length_min": 4809,
+   "segment_length_median": 23544.0,
+   "segment_length_max": 32990
+  },
+  "subject109": {
+   "raw_rows": 8477,
+   "retained_rows": 6391,
+   "nan_total_before_fill": 45,
+   "nan_fraction_per_channel": {
+    "hand_acc16_x": 0.00031294007197621654,
+    "hand_acc16_y": 0.00031294007197621654,
+    "hand_acc16_z": 0.00031294007197621654,
+    "hand_gyro_x": 0.00031294007197621654,
+    "hand_gyro_y": 0.00031294007197621654,
+    "hand_gyro_z": 0.00031294007197621654,
+    "hand_mag_x": 0.00031294007197621654,
+    "hand_mag_y": 0.00031294007197621654,
+    "hand_mag_z": 0.00031294007197621654,
+    "chest_acc16_x": 0.0,
+    "chest_acc16_y": 0.0,
+    "chest_acc16_z": 0.0,
+    "chest_gyro_x": 0.0,
+    "chest_gyro_y": 0.0,
+    "chest_gyro_z": 0.0,
+    "chest_mag_x": 0.0,
+    "chest_mag_y": 0.0,
+    "chest_mag_z": 0.0,
+    "ankle_acc16_x": 0.00046941010796432484,
+    "ankle_acc16_y": 0.00046941010796432484,
+    "ankle_acc16_z": 0.00046941010796432484,
+    "ankle_gyro_x": 0.00046941010796432484,
+    "ankle_gyro_y": 0.00046941010796432484,
+    "ankle_gyro_z": 0.00046941010796432484,
+    "ankle_mag_x": 0.00046941010796432484,
+    "ankle_mag_y": 0.00046941010796432484,
+    "ankle_mag_z": 0.00046941010796432484
+   },
+   "longest_nan_run_per_channel": {
+    "hand_acc16_x": 2,
+    "hand_acc16_y": 2,
+    "hand_acc16_z": 2,
+    "hand_gyro_x": 2,
+    "hand_gyro_y": 2,
+    "hand_gyro_z": 2,
+    "hand_mag_x": 2,
+    "hand_mag_y": 2,
+    "hand_mag_z": 2,
+    "chest_acc16_x": 0,
+    "chest_acc16_y": 0,
+    "chest_acc16_z": 0,
+    "chest_gyro_x": 0,
+    "chest_gyro_y": 0,
+    "chest_gyro_z": 0,
+    "chest_mag_x": 0,
+    "chest_mag_y": 0,
+    "chest_mag_z": 0,
+    "ankle_acc16_x": 2,
+    "ankle_acc16_y": 2,
+    "ankle_acc16_z": 2,
+    "ankle_gyro_x": 2,
+    "ankle_gyro_y": 2,
+    "ankle_gyro_z": 2,
+    "ankle_mag_x": 2,
+    "ankle_mag_y": 2,
+    "ankle_mag_z": 2
+   },
+   "longest_nan_run": 2,
+   "activity_sequence": [
+    [
+     24,
+     6391
+    ]
+   ],
+   "change_points": [],
+   "n_change_points": 0,
+   "eligible": false,
+   "segment_length_min": 6391,
+   "segment_length_median": 6391.0,
+   "segment_length_max": 6391
+  }
+ },
+ "eligible_subjects": [
+  "subject101",
+  "subject102",
+  "subject103",
+  "subject104",
+  "subject105",
+  "subject106",
+  "subject107",
+  "subject108"
+ ],
+ "total_retained_samples": 1942872,
+ "total_retained_samples_eligible": 1936481,
+ "total_change_points": 99,
+ "total_change_points_eligible": 99,
+ "layout_source": "readme.pdf, II.1: \"Each of the data-files contains 54 columns per row, the columns contain the following data: 1 timestamp (s); 2 activityID; 3 heart rate (bpm); 4-20 IMU hand; 21-37 IMU chest; 38-54 IMU ankle. The IMU sensory data contains the following columns: 1 temperature; 2-4 3D-acceleration data (ms-2), scale: +-16g, resolution: 13-bit; 5-7 3D-acceleration data (ms-2), scale: +-6g, resolution: 13-bit; 8-10 3D-gyroscope data (rad/s); 11-13 3D-magnetometer data (uT); 14-17 orientation (invalid in this data collection)\". Also: \"Missing sensory data due to wireless data dropping: missing values are indicated with NaN.\" and \"data labeled with activityID=0 should be discarded in any kind of analysis.\" Matches the pre-registered layout; no contradiction.",
+ "file_sizes_bytes": {
+  "pamap2.zip": 688226940,
+  "PAMAP2_Dataset.zip": 688167640,
+  "readme.pdf": 59070,
+  "subject101.dat": 141698539,
+  "subject102.dat": 207349310,
+  "subject103.dat": 117863364,
+  "subject104.dat": 153227482,
+  "subject105.dat": 173773599,
+  "subject106.dat": 168263273,
+  "subject107.dat": 145823268,
+  "subject108.dat": 190019653,
+  "subject109.dat": 3891140
+ },
+ "download_date": "2026-12-14",
+ "licence": "CC BY 4.0",
+ "source": "https://archive.ics.uci.edu/static/public/231/pamap2+physical+activity+monitoring.zip",
+ "nan_statistics_note": "NaN statistics are on the retained stream (after removing activity 0), before the fill."
+}
