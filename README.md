@@ -1,7 +1,7 @@
 # DECK: label-free drift detection for temporally dependent streams
 
-Code for the paper *DECK: Label-Free Drift Detection for Temporally Dependent Streams With
-Block-Permutation Kernel Tests and Run-Length Control* (Sarkar, Ferdaus, Turan, Mo, Chakrabortty).
+Code for the paper *DECK: Label-Free Drift Detection in Dependent Data Streams With
+Run-Length Control* (Sarkar, Ferdaus, Turan, Mo, Chakrabortty).
 
 DECK compares a reference window with consecutive current windows using a multi-kernel MMD statistic
 calibrated by an exact permutation test over **gapped blocks** of the pooled windows. The kernel family holds

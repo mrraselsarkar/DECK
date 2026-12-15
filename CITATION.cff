@@ -1,6 +1,6 @@
 cff-version: 1.2.0
 message: "If you use this software, please cite it as below."
-title: "DECK: Label-Free Drift Detection for Temporally Dependent Streams With Block-Permutation Kernel Tests and Run-Length Control"
+title: "DECK: Label-Free Drift Detection in Dependent Data Streams With Run-Length Control"
 type: software
 license: MIT
 repository-code: "https://github.com/mrraselsarkar/DECK"
