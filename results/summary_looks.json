@@ -6,7 +6,7 @@
   "ar_fa_max": 0.06000000000000001
  },
  "2, two regimes": {
-  "better": 15,
+  "better": 13,
   "nodiff": 13,
   "worse": 0,
   "usp": 0.8237230493501458,
@@ -15,7 +15,7 @@
   "ar_fa_max": 0.05500000000000001
  },
  "3, three regimes": {
-  "better": 20,
+  "better": 18,
   "nodiff": 8,
   "worse": 0,
   "usp": 0.8474940529444606,
@@ -24,7 +24,7 @@
   "ar_fa_max": 0.075
  },
  "4, third regime reselected": {
-  "better": 20,
+  "better": 18,
   "nodiff": 8,
   "worse": 0,
   "usp": 0.8478058027369428,
@@ -33,7 +33,7 @@
   "ar_fa_max": 0.075
  },
  "5, level corrected": {
-  "better": 20,
+  "better": 18,
   "nodiff": 8,
   "worse": 0,
   "usp": 0.8619427040312964,
@@ -42,7 +42,7 @@
   "ar_fa_max": 0.045
  },
  "6, final design": {
-  "better": 25,
+  "better": 23,
   "nodiff": 3,
   "worse": 0,
   "usp": 0.8585769864818503,
@@ -51,7 +51,7 @@
   "ar_fa_max": 0.045
  },
  "7, rejected variant": {
-  "better": 24,
+  "better": 22,
   "nodiff": 4,
   "worse": 0,
   "usp": 0.8456890134150785,

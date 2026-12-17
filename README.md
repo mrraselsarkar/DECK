@@ -143,6 +143,13 @@ the record files and are ignored by the analysis.
 `results/raw/archive_stage1` and the `*_r2.jsonl` and `*_r3.jsonl` record files keep the records of the earlier
 looks, and `make_tables.py looks` summarizes them.
 
+The paper compares DECK with 17 detectors: 13 main baselines (10 label-free and three label-based) and four
+further label-based detectors. The record files, `deck/baselines_kernel.py` and several run scripts also hold
+`FoMED-TKDE`, a superseded detector that the paper does not report. `make_tables.py` leaves it out of every
+table, rank and test. `experiments/r8_realdep.py` and `results/summary_realdep.json` keep the wearable
+benchmark as it was scored, with that detector among 11 label-free baselines. Leaving it out changes no
+reported conclusion.
+
 Data (not included; the default folders are `data/...` under `code/`): the USP DS repository (Souza et al., 2020); set `DECK_DATA_ROOT` to the
 folder that contains `New datasets/` and `Old datasets/`. Two development sources are wing-beat recordings of the same
 repository; their files are found by the end of their names (`incremental_balanced.csv` and

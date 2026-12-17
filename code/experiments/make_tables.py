@@ -21,7 +21,8 @@ PAPER = os.path.join(os.path.dirname(os.path.dirname(HERE)), "paper")
 TAB = os.path.join(PAPER, "tables")
 os.makedirs(TAB, exist_ok=True)
 
-UNSUP = ["Raw-MMD", "WB-MMD", "Scan-B", "NEWMA", "CTM", "FoMED-TKDE", "KSWIN", "DriftLens",
+# the record files also hold FoMED-TKDE, a superseded design; it is not reported, ranked or tested
+UNSUP = ["Raw-MMD", "WB-MMD", "Scan-B", "NEWMA", "CTM", "KSWIN", "DriftLens",
          "QT-EWMA", "QuantTree", "EI-kMeans"]
 SUP = ["DDM", "EDDM", "ADWIN", "HDDM-A", "HDDM-W", "PH", "STEPD"]
 # the main paper cites ADWIN and HDDM; the other four label-based detectors are cited and reported in the
@@ -1077,7 +1078,8 @@ def looks_table(name="tab_looks.tex", out="summary_looks.json"):
     Every look is compared with the 14 main baselines in their final (stage-3) configurations, so the
     counts of look 1 differ from those first reported against the stage-2 configurations.
     CPU part: averaging and rank tests on small arrays."""
-    from experiments.devloop import MAIN14
+    from experiments.devloop import MAIN14 as _M
+    MAIN14 = [d for d in _M if d in UNSUP + SUP_MAIN]  # the reported main baselines
     res, lines = {}, []
     # Look 0: one configuration for all streams, A=5000 and (1200,240) with rho=5 (raw/archive_stage1).
     # It covered the semi-synthetic, native and AR(1) streams and stopped early, so it has no

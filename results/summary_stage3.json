@@ -86,20 +86,6 @@
   },
   "stage2": "{\"arl0\": 100000.0, \"betting\": \"plugin\"}"
  },
- "FoMED-TKDE": {
-  "stage1_f1": 0.2855231880494489,
-  "heldout": 0.2776041812606719,
-  "dev2": 0.32906243516916384,
-  "devnat": 0.34077972907726384,
-  "pooled": 0.31328986059088354,
-  "n": 94,
-  "changed": true,
-  "selected": {
-   "alpha": 0.001,
-   "block": null
-  },
-  "stage2": "{\"alpha\": 0.0001, \"block\": null}"
- },
  "KSWIN": {
   "stage1_f1": 0.6900793650793651,
   "heldout": 0.6397569444444444,
