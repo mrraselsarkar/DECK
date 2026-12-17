@@ -32,7 +32,7 @@ REF = "Clock"  # data-blind reference: shown for scale, never ranked, tested or 
 SHOW = {"FoMED-TKDE": "FoMED", "DECK-iid": "DECK, $b=1$", "DECK-pw": "DECK, Politis--White block",
         "DECK-1k": "DECK, one kernel", "DECK-single": "DECK, single rule",
         "DECK-2reg": "DECK, two regimes", "DECK-nostats": "DECK, no whitened kernels",
-        "DECK-v2": "DECK, look-2 design", "DECK-v1": "DECK, first revision",
+        "DECK-v2": "DECK, look-2 design", "DECK-v1": "DECK, first design",
         "DECK-v3": "DECK, look-4 design", "DECK-u1": "DECK, used part $u=g$",
         "DECK-v5": "DECK, no relevance screen"}
 
@@ -627,7 +627,7 @@ ABL = ["DECK", "DECK-v5", "DECK-u1", "DECK-2reg", "DECK-nostats", "DECK-1k", "DE
 ABL_SHOW = {"DECK": "DECK", "DECK-v5": "No relevance screen", "DECK-u1": "Used part $u=g$", "DECK-2reg": "Two regimes",
             "DECK-nostats": "No whitened kernels",
             "DECK-1k": "One kernel", "DECK-iid": "$b=1$", "DECK-pw": "Politis--White", "DECK-single": "Single rule",
-            "DECK-v3": "Look-4 design", "DECK-v2": "Look-2 design", "DECK-v1": "First revision"}
+            "DECK-v3": "Look-4 design", "DECK-v2": "Look-2 design", "DECK-v1": "First design"}
 
 
 def ablation_table(name="tab_ablation.tex"):
