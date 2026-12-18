@@ -3,6 +3,8 @@ import importlib.util
 import os
 
 import matplotlib.pyplot as plt
+from matplotlib.font_manager import FontProperties
+from matplotlib.mathtext import MathTextParser
 from matplotlib.patches import FancyBboxPatch, Rectangle, FancyArrowPatch
 
 spec = importlib.util.spec_from_file_location(
@@ -36,14 +38,27 @@ def arrow(x0, y0, x1, y1):
                                  lw=0.9, color="black", shrinkA=0, shrinkB=0))
 
 
+_MATH = MathTextParser("path")
+PT = 30 / (2.02 * 72)   # data units per point on the y axis
+
+
+def label(x, y, s, ha="center"):
+    """Text on an exact baseline. Mathtext rounds the height of its box up to a whole point,
+    which lifts a string with math by up to 1 pt; the lift is the y offset of its first glyph."""
+    if "$" in s:
+        y -= _MATH.parse(s, 72, FontProperties()).glyphs[0][-1] * PT
+    ax.text(x, y, s, ha=ha, va="baseline")
+
+
 # ---------------- timeline (top row) ----------------
 y0, h = 19.0, 5.0
-ax.add_patch(Rectangle((1, y0), 14, h, facecolor=GRAY_FILL, edgecolor="black", lw=0.8))
-ax.text(8, y0 + h / 2, "Burn-in", ha="center", va="center")
-x = 15.0
-ax.add_patch(Rectangle((x, y0), 1.6, h, facecolor="white", edgecolor="black", lw=0.8, hatch="////"))
-x += 1.6 + 0.8
-uw, gw = 3.4, 1.6
+uw, gw = 4.2, 2.0   # used part and guard gap of one block
+xg0 = 16.6 - gw     # the g samples skipped after the burn-in
+ax.add_patch(Rectangle((1, y0), xg0 - 1, h, facecolor=GRAY_FILL, edgecolor="black", lw=0.8))
+ax.text((1 + xg0) / 2, y0 + h / 2, "Burn-in", ha="center", va="center_baseline")
+x = xg0
+ax.add_patch(Rectangle((x, y0), gw, h, facecolor="white", edgecolor="black", lw=0.8, hatch="////"))
+x += gw + 0.8
 xr0 = x
 for _ in range(6):
     x = block(x, y0, uw, gw, h, BLUE_FILL, ps.BLUE)
@@ -57,42 +72,54 @@ x += 0.8
 for _ in range(2):
     x = block(x, y0, uw, gw, h, "#f7dada", "#e7a0a0")
 ax.text(x + 1.0, y0 + h / 2, r"$\cdots$", ha="left", va="center")
-ax.annotate("", xy=(98.5, y0 - 1.2), xytext=(1, y0 - 1.2),
-            arrowprops=dict(arrowstyle="-|>", lw=0.8, color="black", mutation_scale=8))
-ax.text(98.5, y0 - 2.6, "Time", ha="right", va="center")
-# braces as plain labels above
-ax.text(8, y0 + h + 1.6, r"Fit whitening, $\hat\theta$, $\hat q$", ha="center", va="bottom")
-ax.text((xr0 + xr1) / 2, y0 + h + 1.6, r"Reference $R$: $K_R$ blocks", ha="center", va="bottom")
-ax.text((xc0 + xc1) / 2, y0 + h + 1.6, r"Current $C$: $K_C$ blocks", ha="center", va="bottom")
-# block length / gap marks under one reference block
+ax.add_patch(FancyArrowPatch((1, y0 - 1.2), (98.5, y0 - 1.2), arrowstyle="-|>", mutation_scale=8,
+                             lw=0.8, color="black", shrinkA=0, shrinkB=0))
+YL = y0 - 3.4        # one baseline for the labels under the time axis
+label(98.5, YL, "Time", ha="right")
+# plain labels above the windows, on one baseline
+YT = y0 + h + 1.9
+label((1 + xg0 + gw) / 2, YT, r"Whitening, $g$, regime", ha="center")
+label((xr0 + xr1) / 2, YT, r"Reference $R$: $K_R$ blocks", ha="center")
+label((xc0 + xc1) / 2, YT, r"Current $C$: $K_C$ blocks", ha="center")
+# marks for the gap after the burn-in and for one block length
+ax.plot([xg0, xg0 + gw], [y0 - 0.4, y0 - 0.4], color="black", lw=0.6)
+label(xg0 + gw / 2, YL, r"$g$", ha="center")
 bx = xr0
 ax.plot([bx, bx + uw + gw], [y0 - 0.4, y0 - 0.4], color="black", lw=0.6)
-ax.text(bx + (uw + gw) / 2, y0 - 2.6, r"$b$", ha="center", va="center")
-ax.text(15.8, y0 - 2.6, r"$g$", ha="center", va="center")
+label(bx + (uw + gw) / 2, YL, r"$b$", ha="center")
 
 # ---------------- test pipeline (bottom row) ----------------
 yb, hb = 2.2, 7.6
-boxes = [
-    (2.0, 17.5, "Pool used blocks", r"of $R$ and $C$"),
-    (22.5, 17.5, "Permute blocks", "random assignments"),
-    (43.0, 17.5, "Kernel statistic", "max over kernels"),
-    (63.5, 15.5, "Block p-value", r"reject if $\hat p\leq\alpha$"),
-    (82.0, 16.0, "Alarm and reset", r"fresh $R$"),
+texts = [
+    ("Pool used blocks", r"of $R$ and $C$"),
+    ("Permute blocks", "at random"),
+    ("Kernel statistic", "max over kernels"),
+    (r"Block $p$-value", r"reject if $\hat p\leq\alpha$"),
+    ("Alarm rule", "and screen"),
+    ("Alarm and reset", r"fresh $R$"),
 ]
-edges = ["black", "black", "black", "black", ps.RED]
+# six equal boxes between the ends of the time axis, with equal arrows between them
+BX0, BX1, GAP = 1.0, 98.5, 2.7
+BW = (BX1 - BX0 - GAP * (len(texts) - 1)) / len(texts)
+boxes = [(BX0 + i * (BW + GAP), BW, t1, t2) for i, (t1, t2) in enumerate(texts)]
+edges = ["black"] * (len(texts) - 1) + [ps.RED]
 for (bx0, bw, t1, t2), ec in zip(boxes, edges):
     ax.add_patch(FancyBboxPatch((bx0, yb), bw, hb, boxstyle="round,pad=0.0,rounding_size=0.8",
                                 facecolor="white", edgecolor=ec, lw=1.0 if ec == "black" else 1.3))
-    ax.text(bx0 + bw / 2, yb + hb * 0.66, t1, ha="center", va="center")
-    ax.text(bx0 + bw / 2, yb + hb * 0.28, t2, ha="center", va="center")
+    label(bx0 + bw / 2, yb + 4.65, t1, ha="center")   # shared baselines
+    label(bx0 + bw / 2, yb + 1.75, t2, ha="center")
 for (a, b) in zip(boxes[:-1], boxes[1:]):
     arrow(a[0] + a[1], yb + hb / 2, b[0], yb + hb / 2)
-# link from timeline to pipeline
-xm = xc0 - 0.4
-ym = 13.2
-ax.plot([xm, xm], [y0 - 3.6, ym], color="black", lw=0.9)
+# link from timeline to pipeline: a bracket under R and C marks the samples of one test,
+# and the arrow to the first box starts at the middle of the bracket
+ybr, tick = 14.0, 0.7
+ax.plot([xr0, xr0, xc1, xc1], [ybr + tick, ybr, ybr, ybr + tick], color="black", lw=0.9,
+        solid_joinstyle="miter", solid_capstyle="butt")
+xm = (xr0 + xc1) / 2
+ym = 12.0
 x1 = boxes[0][0] + boxes[0][1] / 2
-ax.plot([x1, xm], [ym, ym], color="black", lw=0.9)
+ax.plot([xm, xm, x1], [ybr, ym, ym], color="black", lw=0.9, solid_joinstyle="miter",
+        solid_capstyle="butt")
 arrow(x1, ym, x1, yb + hb)
 
 ps.save(fig, OUT)

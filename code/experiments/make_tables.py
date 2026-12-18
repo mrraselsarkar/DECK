@@ -5,6 +5,7 @@ Tables are written to paper/tables/.  Bold marks the best value of a column
 from __future__ import annotations
 
 import json
+import math
 import os
 import sys
 
@@ -487,8 +488,12 @@ PNAME = {"arl0": "$A$", "n0": "$n_0$", "m0": "$m_0$", "l": "$l$", "B0": "$B_0$",
          "drift_confidence": "conf.", "lambda_val": "$\\lambda$", "threshold": "threshold",
          "alpha_drift": "$\\alpha$", "window": "window", "ref_cur_ratio": "$\\varrho$",
          "run_rule": "rule", "stats": "kernels", "K": "$K$", "N": "$N$", "nu": "$\\nu$", "lam": "$\\lambda$",
-         "W": "$W$", "period": "$P$"}
-SKIP_P = {"burnin", "warning_confidence", "lag", "rel", "grow", "dep", "ld", "run_rule", "r_used"}
+         "W": "$W$", "period": "$P$",
+         # relevance screen of regime 2, in the symbols of the paper
+         "vk": "$\\kappa$", "vq": "$\\gamma$", "vm": "$v_m$", "vn": "$v_n$"}
+SKIP_P = {"burnin", "warning_confidence", "lag", "rel", "grow", "dep", "ld", "run_rule", "r_used",
+          # fixed parts of the screen (look-back, filter, minimum of eight boundaries, step v_m/4)
+          "vback", "veto", "vk0", "vp", "vstep"}
 
 
 def _pval(k, v):
@@ -501,6 +506,8 @@ def _pval(k, v):
         return ("$\\{" + ",".join(names[x] for x in v.split(",")) + "\\}$") if v else "none"
     if isinstance(v, float) and k in ("arl0",):
         return f"{v:,.0f}"
+    if isinstance(v, float) and 0 < v < 1e-3 and abs(math.log10(v) - round(math.log10(v))) < 1e-9:
+        return f"$10^{{{int(round(math.log10(v)))}}}$"   # as the grids are written
     if isinstance(v, float):
         return f"{v:g}"
     return str(v).replace("plugin", "plug-in")
